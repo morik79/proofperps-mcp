@@ -4,7 +4,24 @@
   "title": "ProofPerps",
   "description": "Read and trade your ProofPerps simulated trading accounts: risk, positions, orders and quotes.",
   "websiteUrl": "https://docs.proofperps.com/mcp/",
-  "repository": { "url": "https://github.com/morik79/proofperps-mcp", "source": "github" },
-  "version": "1.0.0",
-  "remotes": [ { "type": "streamable-http", "url": "https://app.proofperps.com/mcp" } ]
+  "repository": {
+    "url": "https://github.com/morik79/proofperps-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.proofperps.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://app.proofperps.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }
