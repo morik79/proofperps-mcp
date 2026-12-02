@@ -13,7 +13,7 @@ This repository holds the listing only. The server is hosted by ProofPerps; ther
 ## Connect
 
 ### Claude (claude.ai, Claude Desktop)
-1. Settings > Connectors > Add custom connector.
+1. In claude.ai, open Customize > Connectors, then Add > Add custom connector.
 2. Paste `https://app.proofperps.com/mcp`, then Connect.
 3. Sign in with your ProofPerps account and choose **Read only** or **Read and orders**, then Allow.
 4. Ask: "List my ProofPerps accounts".
